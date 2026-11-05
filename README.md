@@ -3,7 +3,6 @@
 #  Hi, I'm Tanisha Gupta
 
 ###  Python Developer ·  AI & Data ·  Backend Automation
-
 <p>
   <a href="https://linkedin.com/in/tanishagupta-g">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
