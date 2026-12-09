@@ -40,7 +40,7 @@
 <p>
   <img src="https://skillicons.dev/icons?i=python,fastapi,flask,mysql,postgres,sqlite,docker,aws,linux,git&theme=dark"/>
 </p>
------
+
 ## 📈 GitHub Stats
 
 <p>
