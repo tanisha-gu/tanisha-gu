@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Tanisha Gupta 👋</h1>
+<h1 align="center">Hi, I'm Tanisha Gupta </h1>
 <h3 align="center">Python Backend Developer · 1+ yr building telecom data pipelines · FastAPI / Flask · LLM apps</h3>
 
 <p align="center">
