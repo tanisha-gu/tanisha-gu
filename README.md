@@ -41,12 +41,7 @@
   <img src="https://skillicons.dev/icons?i=python,fastapi,flask,mysql,postgres,sqlite,docker,aws,linux,git&theme=dark"/>
 </p>
 
-## 📈 GitHub Stats
 
-<p>
-  <img height="160" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=tanisha-gu&show_icons=true&hide_border=true&theme=default&count_private=true&include_all_commits=true&cache_seconds=21600"/>
-  <img height="160" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanisha-gu&layout=compact&hide_border=true&theme=default&langs_count=8&cache_seconds=21600"/>
-</p>
 
 ## 🎯 What I'm looking for
 
