@@ -7,7 +7,7 @@
   <a href="mailto:tanishaguptacse@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-<p align="center"><b>🟢 Open to Python Backend / Data Engineering roles · Pan-India / Remote</b></p>
+<p align="center"><b>Open to Python Backend / Data Engineering roles · Pan-India / Remote</b></p>
 
 ---
 
