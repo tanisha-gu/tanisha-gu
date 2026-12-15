@@ -13,11 +13,19 @@
 
 ## 💼 Experience
 
-**Python Developer — Movate** *(Telecom domain)*
+**Software Engineer I — Movate** *(Telecom domain · Sep 2025 – Present)*
 - Built Python backend pipelines that process **XML, CSV and Excel** telecom KPI data end to end.
 - Cut pipeline failures by **~40%** with validation, retries and structured error handling.
 - Improved data accuracy by **~25%** and processing speed by **~18%** through Pandas/NumPy optimisation.
 - Worked across the full SDLC with QA and business teams: requirements → build → test → release.
+
+**Tech Lead (Freelance) — Levesque Private Limited** *(Remote · May 2025 – Oct 2025)*
+- Led project delivery for a client, reporting directly to the CEO, with a focus on code quality, attention to detail, and meeting timelines and processes.
+
+## 📚 Publications & IP
+
+- Published IEEE research paper
+- Patent filed (under examination)
 
 ## 🚀 Featured Projects
 
