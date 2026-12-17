@@ -27,7 +27,7 @@
 - Published IEEE research paper
 - Patent filed (under examination)
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -38,7 +38,7 @@
 | [**Retail Inventory Agents**](https://github.com/tanisha-gu/retail-inventory-agents) | Multi-agent AI simulation for demand forecasting and restocking (Hack the Future) | Python · AI agents |
 | [**FloatChat**](https://github.com/tanisha-gu/FloatChat---AI-Powered-Conversational-Interface-for-ARGO-Ocean-Data-Discovery-and-Visualization) | Conversational AI to query and visualise ARGO ocean data | Python · LLM · Data viz |
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Backend:** Python · FastAPI · Flask · REST APIs · JWT · WebSockets
 - **Data:** Pandas · NumPy · SQL · MySQL · PostgreSQL · SQLite · ETL · XML/CSV/Excel processing
