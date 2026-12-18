@@ -22,10 +22,13 @@
 **Tech Lead (Freelance) — Levesque Private Limited** *(Remote · May 2025 – Oct 2025)*
 - Led project delivery for a client, reporting directly to the CEO, with a focus on code quality, attention to detail, and meeting timelines and processes.
 
-## 📚 Publications & IP
+## 📚 Publications, Patent & Achievements
 
-- Published IEEE research paper
-- Patent filed (under examination)
+- **IEEE 6th CICT (2023):** Ride-powered dual-battery charging layout mechanism for E-bikes
+- **IEEE ICBDML-2024:** Leveraging Big Data for Enhanced Social Media Marketing: Application and Implementation
+- **Patent (under examination):** Modular Street Lighting System using LoRaWAN — Application No. 202421040359
+- **Certifications:** Google – Introduction to Generative AI · Microsoft Learn – Foundations of Agentic AI in GitHub · AWS Academy – Cloud Architecting
+- **Hackathons:** Grand Finale, India Runs on Voice 2026 (Scaler × Wispr Flow) · Finalist, Smart India Hackathon 2023
 
 ##  Featured Projects
 
@@ -37,12 +40,13 @@
 | [**Sales Revenue Forecasting**](https://github.com/tanisha-gu/sales-forecast-ml) | End-to-end ML forecasting, **R² = 0.996** | Pandas · Scikit-learn · Gradient Boosting |
 | [**Retail Inventory Agents**](https://github.com/tanisha-gu/retail-inventory-agents) | Multi-agent AI simulation for demand forecasting and restocking (Hack the Future) | Python · AI agents |
 | [**FloatChat**](https://github.com/tanisha-gu/FloatChat---AI-Powered-Conversational-Interface-for-ARGO-Ocean-Data-Discovery-and-Visualization) | Conversational AI to query and visualise ARGO ocean data | Python · LLM · Data viz |
+| **Dawai Bolo** | Voice-first, multilingual medicine companion for elders — team lead, India Runs on Voice Grand Finale (Scaler × Wispr Flow) | Voice AI |
 
 ##  Tech Stack
 
 - **Backend:** Python · FastAPI · Flask · REST APIs · JWT · WebSockets
 - **Data:** Pandas · NumPy · SQL · MySQL · PostgreSQL · SQLite · ETL · XML/CSV/Excel processing
-- **AI / ML:** LangChain · FAISS · Ollama · Scikit-learn · Matplotlib
+- **AI / ML:** LLMs · RAG · LangChain · LangGraph · Agentic AI · Prompt Engineering · FAISS · Ollama · Scikit-learn · OpenCV · Matplotlib
 - **Tools & Cloud:** Git · Docker · AWS · Linux · Selenium · pytest
 
 <p>
