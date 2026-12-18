@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Tanisha Gupta </h1>
-<h3 align="center">Python Backend Developer · 1+ yr building telecom data pipelines · FastAPI / Flask · LLM apps</h3>
+<h3 align="center">Software Engineer · Python Backend & GenAI · FastAPI / Flask · LangChain / RAG · 1+ yr industry experience</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tanishagupta-g/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -7,7 +7,7 @@
   <a href="mailto:tanishaguptacse@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-<p align="center"><b>Open to Python Backend / Data Engineering roles · Pan-India / Remote</b></p>
+<p align="center"><b>Open to Software Engineer / Python Backend / AI Engineer roles · Pan-India / Remote · 30-day notice</b></p>
 
 ---
 
@@ -57,6 +57,6 @@
 
 ## 🎯 What I'm looking for
 
-A **Python Backend / Data Engineer** role where I can build reliable APIs and data pipelines.
+A **Software Engineer / Python Backend / AI Engineer** role where I can build reliable APIs, data pipelines and LLM-powered features (RAG, agents) that ship to real users.
 
 📩 **Recruiters:** reach me at **tanishaguptacse@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/tanishagupta-g/).
