@@ -44,7 +44,7 @@
 
 ##  Tech Stack
 
-- **Backend:** Python · FastAPI · Flask · REST APIs · JWT · WebSockets
+- **Backend:** Python · FastAPI · Flask · Django · REST APIs · JWT · WebSockets
 - **Data:** Pandas · NumPy · SQL · MySQL · PostgreSQL · SQLite · ETL · XML/CSV/Excel processing
 - **AI / ML:** LLMs · RAG · LangChain · LangGraph · Agentic AI · Prompt Engineering · FAISS · Ollama · Scikit-learn · OpenCV · Matplotlib
 - **Tools & Cloud:** Git · Docker · AWS · Linux · Selenium · pytest
