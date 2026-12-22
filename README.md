@@ -50,7 +50,7 @@
 - **Tools & Cloud:** Git · Docker · AWS · Linux · Selenium · pytest
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,mysql,postgres,sqlite,docker,aws,linux,git&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,mysql,postgres,sqlite,docker,aws,linux, git&theme=dark"/>
 </p>
 
 
