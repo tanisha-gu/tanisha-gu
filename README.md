@@ -11,7 +11,7 @@
 
 ---
 
-## 💼 Experience
+##  Experience
 
 **Software Engineer I — Movate** *(Telecom domain · Sep 2025 – Present)*
 - Built Python backend pipelines that process **XML, CSV and Excel** telecom KPI data end to end.
@@ -22,7 +22,7 @@
 **Tech Lead (Freelance) — Levesque Private Limited** *(Remote · May 2025 – Oct 2025)*
 - Led project delivery for a client, reporting directly to the CEO, with a focus on code quality, attention to detail, and meeting timelines and processes.
 
-## 📚 Publications, Patent & Achievements
+## Publications, Patent & Achievements
 
 - **IEEE 6th CICT (2023):** Ride-powered dual-battery charging layout mechanism for E-bikes
 - **IEEE ICBDML-2024:** Leveraging Big Data for Enhanced Social Media Marketing: Application and Implementation
@@ -55,7 +55,7 @@
 
 
 
-## 🎯 What I'm looking for
+## What I'm looking for
 
 A **Software Engineer / Python Backend / AI Engineer** role where I can build reliable APIs, data pipelines and LLM-powered features (RAG, agents) that ship to real users.
 
